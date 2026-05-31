@@ -81,4 +81,4 @@ dev:         開発プロセス      // Git、アジャイル・スクラム、�
 - タイムアウトは30秒
 - choicesは必ず4件
 - answerはchoicesのいずれかと完全一致するテキスト
-- Bedrockモデル: claude sonnet（ap-northeast-1）
+- Bedrockモデル: claude haiku（ap-northeast-1）
